@@ -1,0 +1,133 @@
+{
+  "common": {
+    "appName": "WasteWise AI",
+    "tagline": "From Waste Recognition to Circular Economy",
+    "loading": "Loading...",
+    "error": "Something went wrong",
+    "retry": "Try Again",
+    "cancel": "Cancel",
+    "confirm": "Confirm",
+    "delete": "Delete",
+    "save": "Save",
+    "back": "Back",
+    "close": "Close",
+    "yes": "Yes",
+    "no": "No",
+    "ok": "OK"
+  },
+  "tabs": {
+    "home": "Home",
+    "scanner": "Scanner",
+    "guide": "Guide",
+    "impact": "Impact",
+    "history": "History"
+  },
+  "home": {
+    "greeting": "Hello, Eco Warrior! 👋",
+    "subtitle": "What waste would you like to identify today?",
+    "scanButton": "Scan Waste",
+    "recentScans": "Recent Scans",
+    "viewAll": "View All",
+    "noRecentScans": "No recent scans yet",
+    "startScanning": "Start scanning to track your impact",
+    "totalScanned": "Total Scanned",
+    "co2Saved": "CO₂ Saved",
+    "items": "items",
+    "kg": "kg"
+  },
+  "scanner": {
+    "title": "Scan Waste",
+    "cameraPermissionTitle": "Camera Access Required",
+    "cameraPermissionMessage": "WasteWise needs camera access to scan waste items.",
+    "openSettings": "Open Settings",
+    "capture": "Capture",
+    "pickFromLibrary": "Pick from Library",
+    "analyseButton": "Analyse Waste",
+    "retake": "Retake",
+    "analysing": "Analysing your waste...",
+    "pleaseWait": "Please wait while AI analyses the image",
+    "invalidImage": "Invalid image format. Please use JPEG or PNG.",
+    "imageTooLarge": "Image too large. Maximum size is 10MB.",
+    "uploadError": "Failed to upload image. Please try again.",
+    "lowConfidence": "Image unclear. Please take a clearer photo.",
+    "tips": "Tips for best results",
+    "tip1": "Ensure good lighting",
+    "tip2": "Keep the item in focus",
+    "tip3": "Show the full item in frame"
+  },
+  "result": {
+    "title": "Analysis Result",
+    "objectName": "Identified Object",
+    "wasteCategory": "Waste Category",
+    "materialType": "Material Type",
+    "recyclability": "Recyclability",
+    "confidence": "Confidence",
+    "contamination": "Contamination Notes",
+    "recyclingInstructions": "Recycling Instructions",
+    "safetyPrecautions": "Safety Precautions",
+    "estimatedValue": "Estimated Value",
+    "environmentalImpact": "Environmental Impact",
+    "co2Saved": "CO₂ Saved",
+    "waterSaved": "Water Saved",
+    "disclaimer": "* Environmental values are estimates based on general material data",
+    "valueDisclaimer": "* Price estimates based on general market ranges",
+    "scanAnother": "Scan Another",
+    "saved": "Saved to history"
+  },
+  "guide": {
+    "title": "Recycling Guide",
+    "search": "Search categories...",
+    "noResults": "No categories found",
+    "howToRecycle": "How to Recycle",
+    "acceptedMaterials": "Accepted Materials"
+  },
+  "impact": {
+    "title": "My Impact",
+    "totalScans": "Total Scans",
+    "co2Saved": "CO₂ Saved",
+    "waterSaved": "Water Saved",
+    "categoryBreakdown": "By Category",
+    "emptyTitle": "No Impact Yet",
+    "emptySubtitle": "Start scanning waste items to track your environmental contribution",
+    "motivational": "Every scan counts! 🌱",
+    "kg": "kg",
+    "litres": "L"
+  },
+  "history": {
+    "title": "Scan History",
+    "empty": "No scans yet",
+    "emptySubtitle": "Your scan history will appear here",
+    "clearAll": "Clear All",
+    "clearConfirmTitle": "Clear History",
+    "clearConfirmMessage": "Are you sure you want to delete all scan history? This cannot be undone.",
+    "deleteItem": "Delete this item?",
+    "deleteConfirm": "Delete",
+    "deletedSuccess": "Item deleted"
+  },
+  "settings": {
+    "title": "Settings",
+    "language": "Language",
+    "english": "English",
+    "indonesian": "Bahasa Indonesia",
+    "about": "About",
+    "appVersion": "App Version",
+    "hackathon": "Built for AI & Technology Hackathon 2026",
+    "clearHistory": "Clear Scan History",
+    "clearHistorySubtitle": "Remove all saved scans",
+    "developer": "Developer"
+  },
+  "categories": {
+    "recyclable": "Recyclable",
+    "organic": "Organic",
+    "hazardous": "Hazardous",
+    "residual": "Residual",
+    "electronic": "Electronic",
+    "unknown": "Unknown"
+  },
+  "recyclability": {
+    "high": "Highly Recyclable",
+    "medium": "Moderately Recyclable",
+    "low": "Low Recyclability",
+    "not recyclable": "Not Recyclable"
+  }
+}

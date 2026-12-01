@@ -1,0 +1,141 @@
+import type { GeminiAnalysisResult } from './types';
+
+export const MOCK_RESULTS: GeminiAnalysisResult[] = [
+  {
+    objectName: 'Plastic Water Bottle',
+    wasteCategory: 'recyclable',
+    materialType: 'PET Plastic (#1)',
+    recyclability: 'high',
+    confidenceScore: 0.95,
+    contaminationNotes: 'Slight water residue — rinse before recycling',
+    recyclingInstructions: [
+      'Empty and rinse the bottle thoroughly with water',
+      'Remove the cap — it may need to be recycled separately',
+      'Crush the bottle flat to save space in the recycling bin',
+      'Check the resin code (#1 PET) on the bottom',
+      'Place in the plastic recycling bin',
+    ],
+    safetyPrecautions: [],
+    estimatedValue: { min: 0.1, max: 0.3, unit: 'USD/kg' },
+    environmentalImpact: {
+      co2SavedKg: 1.5,
+      waterSavedLitres: 17,
+      notes: 'Recycling 1 kg of PET saves approximately 1.5 kg CO₂ vs virgin production',
+    },
+  },
+  {
+    objectName: 'Aluminium Can',
+    wasteCategory: 'recyclable',
+    materialType: 'Aluminium',
+    recyclability: 'high',
+    confidenceScore: 0.98,
+    contaminationNotes: null,
+    recyclingInstructions: [
+      'Rinse the can to remove any beverage residue',
+      'Crush lightly to save space',
+      'Place in the metal or aluminium recycling bin',
+      'Do not remove the pull tab — it can be recycled attached',
+    ],
+    safetyPrecautions: ['Mind sharp edges when crushing the can'],
+    estimatedValue: { min: 0.8, max: 1.5, unit: 'USD/kg' },
+    environmentalImpact: {
+      co2SavedKg: 9.0,
+      waterSavedLitres: 40,
+      notes: 'Recycling aluminium saves 95% of the energy required to produce new aluminium from bauxite',
+    },
+  },
+  {
+    objectName: 'Cardboard Box',
+    wasteCategory: 'recyclable',
+    materialType: 'Corrugated Cardboard',
+    recyclability: 'high',
+    confidenceScore: 0.92,
+    contaminationNotes: 'Remove any tape, staples, or plastic packaging before recycling',
+    recyclingInstructions: [
+      'Flatten the box completely to maximise space',
+      'Remove all tape, staples, and plastic windows',
+      'Keep cardboard dry — wet cardboard cannot be recycled',
+      'Bundle with other cardboard or place in paper/cardboard bin',
+    ],
+    safetyPrecautions: [],
+    estimatedValue: { min: 0.05, max: 0.15, unit: 'USD/kg' },
+    environmentalImpact: {
+      co2SavedKg: 0.9,
+      waterSavedLitres: 7,
+      notes: 'Recycling 1 tonne of cardboard saves approximately 900 kg of CO₂',
+    },
+  },
+  {
+    objectName: 'Smartphone',
+    wasteCategory: 'electronic',
+    materialType: 'Mixed Electronics (glass, aluminium, lithium)',
+    recyclability: 'medium',
+    confidenceScore: 0.91,
+    contaminationNotes: null,
+    recyclingInstructions: [
+      'Back up your data and perform a factory reset to erase personal data',
+      'Remove the SIM card and any memory cards',
+      'Do NOT place in regular waste or recycling bins',
+      'Find the nearest e-waste drop-off point or manufacturer take-back program',
+      'Consider donating if the phone still works',
+    ],
+    safetyPrecautions: [
+      'Do not puncture or crush the battery — risk of fire',
+      'If battery is swollen, handle with extra care and take to a specialist',
+    ],
+    estimatedValue: null,
+    environmentalImpact: {
+      co2SavedKg: 70.0,
+      waterSavedLitres: 13000,
+      notes: 'Proper e-waste recycling recovers precious metals and prevents toxic leaching into soil',
+    },
+  },
+  {
+    objectName: 'Food Scraps',
+    wasteCategory: 'organic',
+    materialType: 'Organic Food Waste',
+    recyclability: 'high',
+    confidenceScore: 0.87,
+    contaminationNotes: null,
+    recyclingInstructions: [
+      'Separate from non-organic waste immediately',
+      'Add to a home compost bin or bokashi system',
+      'Mix with dry materials (cardboard, dried leaves) to balance moisture',
+      'Avoid adding meat, dairy, or oily foods to open compost',
+      'Use finished compost as natural garden fertiliser',
+    ],
+    safetyPrecautions: [],
+    estimatedValue: null,
+    environmentalImpact: {
+      co2SavedKg: 0.5,
+      waterSavedLitres: 3,
+      notes: 'Composting food waste prevents methane emissions from landfill, a potent greenhouse gas',
+    },
+  },
+  {
+    objectName: 'Fluorescent Light Bulb',
+    wasteCategory: 'hazardous',
+    materialType: 'Glass, Mercury, Phosphor',
+    recyclability: 'low',
+    confidenceScore: 0.89,
+    contaminationNotes: 'Contains mercury — do not break',
+    recyclingInstructions: [
+      'Handle carefully — do not break the bulb',
+      'Store in original packaging if possible',
+      'Take to a designated hazardous waste collection facility',
+      'Many hardware stores accept used fluorescent bulbs for recycling',
+      'Never place in regular household waste',
+    ],
+    safetyPrecautions: [
+      'Contains mercury — toxic if the bulb is broken',
+      'If broken: ventilate the room, leave for 15 minutes, collect fragments carefully with damp paper towels',
+      'Do not vacuum broken fragments — it spreads mercury vapour',
+    ],
+    estimatedValue: null,
+    environmentalImpact: null,
+  },
+];
+
+// Set EXPO_PUBLIC_USE_MOCK=true in .env.local to use mock data during development
+// Useful when Gemini API is unavailable during demos
+export const USE_MOCK = process.env['EXPO_PUBLIC_USE_MOCK'] === 'true';

@@ -1,0 +1,133 @@
+{
+  "common": {
+    "appName": "WasteWise AI",
+    "tagline": "Dari Pengenalan Sampah ke Ekonomi Sirkular",
+    "loading": "Memuat...",
+    "error": "Terjadi kesalahan",
+    "retry": "Coba Lagi",
+    "cancel": "Batal",
+    "confirm": "Konfirmasi",
+    "delete": "Hapus",
+    "save": "Simpan",
+    "back": "Kembali",
+    "close": "Tutup",
+    "yes": "Ya",
+    "no": "Tidak",
+    "ok": "OK"
+  },
+  "tabs": {
+    "home": "Beranda",
+    "scanner": "Scanner",
+    "guide": "Panduan",
+    "impact": "Dampak",
+    "history": "Riwayat"
+  },
+  "home": {
+    "greeting": "Halo, Pejuang Lingkungan! 👋",
+    "subtitle": "Sampah apa yang ingin kamu identifikasi hari ini?",
+    "scanButton": "Scan Sampah",
+    "recentScans": "Scan Terbaru",
+    "viewAll": "Lihat Semua",
+    "noRecentScans": "Belum ada scan terbaru",
+    "startScanning": "Mulai scan untuk melacak dampakmu",
+    "totalScanned": "Total Scan",
+    "co2Saved": "CO₂ Tersimpan",
+    "items": "item",
+    "kg": "kg"
+  },
+  "scanner": {
+    "title": "Scan Sampah",
+    "cameraPermissionTitle": "Izin Kamera Diperlukan",
+    "cameraPermissionMessage": "WasteWise memerlukan akses kamera untuk memindai sampah.",
+    "openSettings": "Buka Pengaturan",
+    "capture": "Ambil Foto",
+    "pickFromLibrary": "Pilih dari Galeri",
+    "analyseButton": "Analisis Sampah",
+    "retake": "Ambil Ulang",
+    "analysing": "Menganalisis sampah Anda...",
+    "pleaseWait": "Mohon tunggu sementara AI menganalisis gambar",
+    "invalidImage": "Format gambar tidak valid. Gunakan JPEG atau PNG.",
+    "imageTooLarge": "Gambar terlalu besar. Ukuran maksimum 10MB.",
+    "uploadError": "Gagal mengunggah gambar. Silakan coba lagi.",
+    "lowConfidence": "Gambar kurang jelas. Silakan ambil foto yang lebih jelas.",
+    "tips": "Tips untuk hasil terbaik",
+    "tip1": "Pastikan pencahayaan cukup",
+    "tip2": "Jaga fokus kamera",
+    "tip3": "Tampilkan seluruh item dalam bingkai"
+  },
+  "result": {
+    "title": "Hasil Analisis",
+    "objectName": "Objek Teridentifikasi",
+    "wasteCategory": "Kategori Sampah",
+    "materialType": "Jenis Material",
+    "recyclability": "Daur Ulang",
+    "confidence": "Tingkat Keyakinan",
+    "contamination": "Catatan Kontaminasi",
+    "recyclingInstructions": "Panduan Daur Ulang",
+    "safetyPrecautions": "Tindakan Keamanan",
+    "estimatedValue": "Estimasi Nilai",
+    "environmentalImpact": "Dampak Lingkungan",
+    "co2Saved": "CO₂ Tersimpan",
+    "waterSaved": "Air Tersimpan",
+    "disclaimer": "* Nilai lingkungan adalah estimasi berdasarkan data material umum",
+    "valueDisclaimer": "* Estimasi harga berdasarkan kisaran pasar umum",
+    "scanAnother": "Scan Lagi",
+    "saved": "Tersimpan ke riwayat"
+  },
+  "guide": {
+    "title": "Panduan Daur Ulang",
+    "search": "Cari kategori...",
+    "noResults": "Kategori tidak ditemukan",
+    "howToRecycle": "Cara Mendaur Ulang",
+    "acceptedMaterials": "Material yang Diterima"
+  },
+  "impact": {
+    "title": "Dampak Saya",
+    "totalScans": "Total Scan",
+    "co2Saved": "CO₂ Tersimpan",
+    "waterSaved": "Air Tersimpan",
+    "categoryBreakdown": "Per Kategori",
+    "emptyTitle": "Belum Ada Dampak",
+    "emptySubtitle": "Mulai scan sampah untuk melacak kontribusi lingkunganmu",
+    "motivational": "Setiap scan berarti! 🌱",
+    "kg": "kg",
+    "litres": "L"
+  },
+  "history": {
+    "title": "Riwayat Scan",
+    "empty": "Belum ada scan",
+    "emptySubtitle": "Riwayat scan kamu akan muncul di sini",
+    "clearAll": "Hapus Semua",
+    "clearConfirmTitle": "Hapus Riwayat",
+    "clearConfirmMessage": "Yakin ingin menghapus semua riwayat scan? Tindakan ini tidak dapat dibatalkan.",
+    "deleteItem": "Hapus item ini?",
+    "deleteConfirm": "Hapus",
+    "deletedSuccess": "Item dihapus"
+  },
+  "settings": {
+    "title": "Pengaturan",
+    "language": "Bahasa",
+    "english": "English",
+    "indonesian": "Bahasa Indonesia",
+    "about": "Tentang",
+    "appVersion": "Versi Aplikasi",
+    "hackathon": "Dibuat untuk AI & Technology Hackathon 2026",
+    "clearHistory": "Hapus Riwayat Scan",
+    "clearHistorySubtitle": "Hapus semua scan yang tersimpan",
+    "developer": "Pengembang"
+  },
+  "categories": {
+    "recyclable": "Dapat Didaur Ulang",
+    "organic": "Organik",
+    "hazardous": "Berbahaya",
+    "residual": "Residu",
+    "electronic": "Elektronik",
+    "unknown": "Tidak Diketahui"
+  },
+  "recyclability": {
+    "high": "Sangat Bisa Didaur Ulang",
+    "medium": "Cukup Bisa Didaur Ulang",
+    "low": "Sulit Didaur Ulang",
+    "not recyclable": "Tidak Bisa Didaur Ulang"
+  }
+}
