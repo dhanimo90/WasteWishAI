@@ -73,12 +73,13 @@ export default function ResultScreen() {
         contentContainerStyle={styles.content}
         showsVerticalScrollIndicator={false}
       >
-        {/* Image with category colour overlay strip */}
+        {/* Photo shown full and proportional (4:3) instead of a short cropped banner */}
         {result.imageUri ? (
           <View style={styles.imageContainer}>
             <Image
               source={{ uri: result.imageUri }}
               style={styles.image}
+              resizeMode="cover"
               accessibilityLabel={`Image of ${result.objectName}`}
             />
             <View
@@ -160,18 +161,19 @@ const styles = StyleSheet.create({
   scroll: { flex: 1 },
   content: {
     padding: Spacing.md,
-    paddingBottom: Spacing.xxl,
+    paddingBottom: Spacing.xl,
     gap: 0,
   },
   imageContainer: {
     marginBottom: Spacing.md,
     borderRadius: Radius.lg,
     overflow: 'hidden',
+    backgroundColor: Colors.surfaceSecondary,
     ...Shadow.md,
   },
   image: {
     width: '100%',
-    height: 220,
+    aspectRatio: 4 / 3,
   },
   imageStrip: {
     height: 4,
@@ -181,7 +183,7 @@ const styles = StyleSheet.create({
     ...Typography.caption,
     color: Colors.textTertiary,
     textAlign: 'center',
-    marginTop: Spacing.sm,
+    marginTop: Spacing.xs,
   },
   footer: {
     padding: Spacing.md,

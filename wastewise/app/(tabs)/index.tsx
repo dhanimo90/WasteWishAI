@@ -32,6 +32,13 @@ export default function HomeScreen() {
     [],
   );
 
+  // Scan flow at a glance: photo -> AI analysis -> recycling guide
+  const howSteps = [
+    t('home.scanButton'),
+    t('scanner.analyseButton'),
+    t('guide.title'),
+  ];
+
   return (
     <SafeAreaView style={styles.safe} edges={['top']}>
       <ScrollView
@@ -81,22 +88,45 @@ export default function HomeScreen() {
           </Pressable>
         </View>
 
-        {/* Impact Stats */}
-        {stats.totalScans > 0 && (
-          <View style={styles.statsRow}>
-            <StatTile
-              emoji="🔍"
-              value={String(stats.totalScans)}
-              label={t('home.totalScanned')}
-            />
-            <View style={styles.statDivider} />
-            <StatTile
-              emoji="🌱"
-              value={`${stats.totalCo2SavedKg} kg`}
-              label={t('home.co2Saved')}
-            />
-          </View>
-        )}
+        {/* Impact Stats — always visible, even before the first scan (shows 0) */}
+        <View style={styles.statsRow}>
+          <StatTile
+            emoji="🔍"
+            value={String(stats.totalScans)}
+            label={t('home.totalScanned')}
+          />
+          <View style={styles.statDivider} />
+          <StatTile
+            emoji="🌱"
+            value={`${stats.totalCo2SavedKg} kg`}
+            label={t('home.co2Saved')}
+          />
+          <View style={styles.statDivider} />
+          <StatTile
+            emoji="💧"
+            value={`${stats.totalWaterSavedLitres} L`}
+            label={t('impact.waterSaved')}
+          />
+        </View>
+
+        {/* How it works — the scan flow at a glance */}
+        <View style={styles.howSection}>
+          {howSteps.map((label, i) => (
+            <React.Fragment key={label}>
+              <View style={styles.howStep}>
+                <View style={styles.howNumber}>
+                  <Text style={styles.howNumberText}>{i + 1}</Text>
+                </View>
+                <Text style={styles.howLabel} numberOfLines={2}>
+                  {label}
+                </Text>
+              </View>
+              {i < howSteps.length - 1 && (
+                <Text style={styles.howArrow}>›</Text>
+              )}
+            </React.Fragment>
+          ))}
+        </View>
 
         {/* Recent Scans */}
         <View style={styles.section}>
@@ -115,7 +145,7 @@ export default function HomeScreen() {
           </View>
 
           {recentScans.length === 0 ? (
-            <Card style={styles.emptyCard} padding={Spacing.xl}>
+            <Card style={styles.emptyCard} padding={Spacing.lg}>
               <Text style={styles.emptyEmoji}>🌍</Text>
               <Text style={styles.emptyTitle}>{t('home.noRecentScans')}</Text>
               <Text style={styles.emptySubtitle}>{t('home.startScanning')}</Text>
@@ -247,7 +277,7 @@ const styles = StyleSheet.create({
     backgroundColor: Colors.primary,
     paddingHorizontal: Spacing.md,
     paddingTop: Spacing.md,
-    paddingBottom: Spacing.xl,
+    paddingBottom: Spacing.lg,
     borderBottomLeftRadius: 28,
     borderBottomRightRadius: 28,
     ...Shadow.lg,
@@ -271,18 +301,19 @@ const styles = StyleSheet.create({
     letterSpacing: -0.3,
   },
   settingsBtn: {
-    width: 40,
-    height: 40,
-    borderRadius: 20,
-    backgroundColor: 'rgba(255,255,255,0.15)',
+    width: 44,
+    height: 44,
+    borderRadius: 22,
+    backgroundColor: Colors.surface,
     alignItems: 'center',
     justifyContent: 'center',
+    ...Shadow.md,
   },
-  settingsIcon: { fontSize: 20 },
+  settingsIcon: { fontSize: 22 },
   subtitle: {
     ...Typography.body,
     color: Colors.accentLight,
-    marginBottom: Spacing.lg,
+    marginBottom: Spacing.md,
     marginTop: 2,
   },
 
@@ -294,6 +325,7 @@ const styles = StyleSheet.create({
     borderRadius: Radius.lg,
     paddingVertical: Spacing.md,
     paddingHorizontal: Spacing.md,
+    minHeight: 60,
     gap: Spacing.md,
     ...Shadow.lg,
   },
@@ -360,16 +392,58 @@ const styles = StyleSheet.create({
     textAlign: 'center',
   },
 
+  /* How it works */
+  howSection: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    backgroundColor: Colors.surface,
+    marginHorizontal: Spacing.md,
+    marginTop: Spacing.md,
+    borderRadius: Radius.lg,
+    paddingVertical: Spacing.sm,
+    paddingHorizontal: Spacing.md,
+    ...Shadow.sm,
+  },
+  howStep: {
+    flex: 1,
+    alignItems: 'center',
+    gap: 4,
+  },
+  howNumber: {
+    width: 26,
+    height: 26,
+    borderRadius: 13,
+    backgroundColor: Colors.accentSoft,
+    alignItems: 'center',
+    justifyContent: 'center',
+  },
+  howNumberText: {
+    fontSize: 13,
+    fontWeight: '700',
+    color: Colors.primary,
+  },
+  howLabel: {
+    ...Typography.caption,
+    fontWeight: '600',
+    color: Colors.textPrimary,
+    textAlign: 'center',
+  },
+  howArrow: {
+    fontSize: 20,
+    color: Colors.textTertiary,
+    marginHorizontal: 2,
+  },
+
   /* Section */
   section: {
-    marginTop: Spacing.lg,
+    marginTop: Spacing.md,
     paddingHorizontal: Spacing.md,
   },
   sectionHeader: {
     flexDirection: 'row',
     justifyContent: 'space-between',
     alignItems: 'center',
-    marginBottom: Spacing.md,
+    marginBottom: Spacing.sm,
   },
   sectionTitle: {
     ...Typography.h4,
@@ -383,7 +457,7 @@ const styles = StyleSheet.create({
 
   /* Empty */
   emptyCard: { alignItems: 'center' },
-  emptyEmoji: { fontSize: 44, marginBottom: Spacing.sm },
+  emptyEmoji: { fontSize: 36, marginBottom: Spacing.sm },
   emptyTitle: {
     ...Typography.h4,
     color: Colors.textPrimary,
